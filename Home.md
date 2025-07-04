@@ -32,6 +32,5 @@
 - Документация API: springdoc-openapi-starter-webmvc-ui
 - Реляционные СУБД: postgresql
 - Управление изменениями базы данных: liquibase-core
-- Unit-тестирование: spring-boot-starter-test
 - Кеширование: spring-boot-starter-cache, caffeine
 - Аннотированная сборка: spring-boot-maven-plugin

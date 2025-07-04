@@ -1,5 +1,4 @@
-# Документация REST API  
-- Формат: **OpenAPI (Swagger)**  
+### Формат: **OpenAPI (Swagger)**  
 
 ### Очистка кешей  
 **POST** /management/clear-caches  

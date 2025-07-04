@@ -7,7 +7,7 @@
 # Исполнители:
 - [Александр Ц.](https://github.com/cykalov-aleksand/)
 - [Михаил С.](https://github.com/Mick210/)
-- [Андрей С.](https://github.com/andrejstrogonov)
+- [Андрей С.](https://github.com/andrejstrogonov/)
 
 # Функции сервиса:
 - отображение информации о сервисе

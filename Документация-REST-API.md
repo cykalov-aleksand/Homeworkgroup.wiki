@@ -44,7 +44,7 @@ GET /recommendation/dynamic/{user_Id}
 GET /recommendation/username/{userName}  
 - Возвращает информацию о клиенте по имени пользователя.  
 <hr>
-Спецификация OpenAPI v3.0.1 описывающая RESTful API сервиса ниже
+### Спецификация OpenAPI v3.0.1 описывающая RESTful API сервиса ниже
 <hr>
 
 

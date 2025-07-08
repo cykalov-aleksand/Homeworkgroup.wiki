@@ -44,5 +44,8 @@ GET /recommendation/dynamic/{user_Id}
 GET /recommendation/username/{userName}  
 - Возвращает информацию о клиенте по имени пользователя.  
 <hr>
-Подробная информация доступна по адресу [http://localhost:8081/swagger-ui/index.html] при запущенном приложении.
+Подробная информация доступна по адресу:
+
+[http://localhost:8081/swagger-ui/index.html](http://localhost:8081/swagger-ui/index.html)
+при запущенном приложении.
 </hr>
